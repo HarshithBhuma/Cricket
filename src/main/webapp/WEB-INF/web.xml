@@ -1,0 +1,28 @@
+<web-app>
+
+	<servlet>
+		<servlet-name>addPlayer</servlet-name>
+		<servlet-class>com.serv.Player</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>addPlayer</servlet-name>
+		<url-pattern>/Player</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>odiRuns</servlet-name>
+		<servlet-class>com.serv.OdiRuns</servlet-class>
+	</servlet>
+
+	<servlet-mapping>
+		<servlet-name>odiRuns</servlet-name>
+		<url-pattern>/odiRuns</url-pattern>
+	</servlet-mapping>
+	
+	
+
+
+
+
+</web-app>
